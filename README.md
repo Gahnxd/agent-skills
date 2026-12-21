@@ -1,4 +1,4 @@
-# gahnxd-skills
+# agent-skills
 
 My personal collection of agent skills (`SKILL.md` format). Works with Claude Code, Codex and Antigravity.
 
@@ -17,14 +17,14 @@ My personal collection of agent skills (`SKILL.md` format). Works with Claude Co
 ### Claude Code plugin
 
 ```
-/plugin marketplace add Gahnxd/gahnxd-skills
-/plugin install gahnxd-skills@gahnxd-skills
+/plugin marketplace add Gahnxd/agent-skills
+/plugin install agent-skills@agent-skills
 ```
 
 ### Any agent (symlinks)
 
 ```sh
-git clone git@github.com:Gahnxd/gahnxd-skills.git && cd gahnxd-skills
+git clone git@github.com:Gahnxd/agent-skills.git && cd agent-skills
 
 scripts/install.sh claude        # ~/.claude/skills
 scripts/install.sh codex         # ~/.codex/skills

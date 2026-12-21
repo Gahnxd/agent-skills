@@ -1,4 +1,4 @@
-# gahnxd-skills
+# agent-skills
 
 Personal agent skills repository. Works with Claude Code, Codex and Antigravity.
 
