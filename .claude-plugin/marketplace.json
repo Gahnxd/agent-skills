@@ -1,0 +1,11 @@
+{
+  "name": "gahnxd-skills",
+  "owner": { "name": "Gahnxd" },
+  "plugins": [
+    {
+      "name": "gahnxd-skills",
+      "source": "./",
+      "description": "Gahn's personal collection of agent skills."
+    }
+  ]
+}
